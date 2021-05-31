@@ -4,6 +4,14 @@
 
 ## 0.1alpha
 
+**General Changes**
+*  Tooltips have been added to disabled items and for general pack guidance (/scripts/guidance.zs)
+*  Thermal Foundation takes metal/ore priority for Aluminum, bronze, copper, tin, electrum, silver.
+*  Steel recipes are limited to techguns blast furnace (new recipe, early game, 4 iron/1 coal), and mekanism afterwards.
+*  Duplicate ores/ingots disabled (not atum)
+*  Uranium and yellorium have been made virtually the same.
+*  Disable ALL FORMS (blocks, upgrades) of chunkloading in all mods besides tiered warpdrive loaders.
+
 **Applied Energestics 2**
 *  Autocrafting fallbacks disabled.
 *  SpatialIO disabled
@@ -13,13 +21,6 @@
 *  Quartz fiber recipe changed, requires hull glass.
 *  Autocrafting (molecular assembler, crafting unit, and pattern) require tropicraft content/gems to craft.
 For full AE2 changes view /scripts/storage.zs
-
-Tooltips have been added to disabled items and for general pack guidance (/scripts/guidance.zs)
-Thermal Foundation takes metal/ore priority for Aluminum, bronze, copper, tin, electrum, silver.
-Steel recipes are limited to techguns blast furnace (new recipe, early game, 4 iron/1 coal), and mekanism afterwards.
-Duplicate ores/ingots disabled (not atum)
-Uranium and yellorium have been made virtually the same.
-Disable ALL FORMS (blocks, upgrades) of chunkloading in all mods besides tiered warpdrive loaders.
 
 Atum portal creation/scarab disabled.
 
