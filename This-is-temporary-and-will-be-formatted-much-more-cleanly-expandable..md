@@ -1,5 +1,3 @@
-This is temporary and will be formatted much more cleanly/expandable.
-
 ### Galactic Drive | Changelog
 
 **# 0.1alpha**
