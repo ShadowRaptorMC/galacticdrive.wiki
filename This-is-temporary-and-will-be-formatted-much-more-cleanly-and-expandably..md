@@ -1,5 +1,6 @@
 ### Galactic Drive | Changelog
 
+***
 
 ## 0.1alpha
 
