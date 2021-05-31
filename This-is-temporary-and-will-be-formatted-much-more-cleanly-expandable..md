@@ -1,8 +1,9 @@
 ### Galactic Drive | Changelog
 
-**# 0.1alpha**
 
-Applied Energestics 2
+## 0.1alpha
+
+**Applied Energestics 2**
 *  Autocrafting fallbacks disabled.
 *  SpatialIO disabled
 *  Annihilation and Formation Planes disabled
