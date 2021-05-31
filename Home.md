@@ -1,6 +1,6 @@
-### TEMPORARY, WILL BE MADE PRETTY
+This is temporary and will be formatted much more cleanly/expandable.
 
-## Changelog
+### Galactic Drive | Changelog
 
 **# 0.1alpha**
 
