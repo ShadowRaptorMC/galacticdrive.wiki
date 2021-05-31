@@ -4,12 +4,12 @@
 
 **# 0.1alpha**
 * Applied Energestics 2 autocrafting fallbacks disabled.
-Applied Energestics 2 SpatialIO disabled
-Applied Energestics 2 Annihilation and Formation Planes disabled
-Applied Energestics 2 Hidden all facades but one for recipe reference.
-Applied Energestics 2 ME Controller, interface, glass cable, illuminated panel, require Betweenlands content/gems to craft.
-Applied Energestics 2 Quartz fiber recipe changed, requires hull glass.
-Applied Energestics 2 autocrafting (molecular assembler, crafting unit, and pattern) require tropicraft content/gems to craft.
+* Applied Energestics 2 SpatialIO disabled
+* Applied Energestics 2 Annihilation and Formation Planes disabled
+* Applied Energestics 2 Hidden all facades but one for recipe reference.
+* Applied Energestics 2 ME Controller, interface, glass cable, illuminated panel, require Betweenlands content/gems to craft.
+* Applied Energestics 2 Quartz fiber recipe changed, requires hull glass.
+* Applied Energestics 2 autocrafting (molecular assembler, crafting unit, and pattern) require tropicraft content/gems to craft.
 For full AE2 changes view /scripts/storage.zs
 
 Tooltips have been added to disabled items and for general pack guidance (/scripts/guidance.zs)
