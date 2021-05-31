@@ -1,7 +1,3 @@
-### Galactic Drive | Changelog
-
-***
-
 ## 0.1alpha
 
 **General Changes**
