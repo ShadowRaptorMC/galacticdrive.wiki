@@ -26,14 +26,14 @@ For full AE2 changes view /scripts/storage.zs.
 - Portal creation and Scarab (portal item) disabled.
 
 **Tropicraft**
-- portal creation/enchanter wand and Piña Colada disabled.
+- Portal creation/enchanter wand and Piña Colada disabled.
 - Drink Mixer disabled, shapeless drink recipes re-added.
 - Remove all overworld generation.
 - Manganese ore drops two manganese dust, instead of itself, processing recipes for the ore removed.
 - Shaka Stone drops cobblestone, instead of itself.
 - Swim animation disabled.
 
-**The Betweenlands** - 
+**The Betweenlands**
 - Bucket fluid types hidden.
 - Rotten food does not return to normal.
 - Disable overworld tool weakness.
