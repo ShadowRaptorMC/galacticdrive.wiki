@@ -1,4 +1,4 @@
-[Galactic Drive Wiki](https://github.com/zediious/galacticdrive/wiki)
+[Homepage](https://github.com/zediious/galacticdrive/wiki)
 
 > ## Changelogs
 
