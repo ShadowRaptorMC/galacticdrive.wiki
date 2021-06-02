@@ -2,4 +2,4 @@
 
 > ## Changelogs
 
-[oi](https://github.com/zediious/galacticdrive/wiki/0.1alpha)
+- [0.1alpha](https://github.com/zediious/galacticdrive/wiki/0.1alpha)
