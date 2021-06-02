@@ -1,4 +1,4 @@
-[Homepage](https://github.com/zediious/galacticdrive/wiki)
+[Landing Page](https://github.com/zediious/galacticdrive/wiki)
 
 > ## Playing Galactic Drive
 
