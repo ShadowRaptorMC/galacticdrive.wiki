@@ -1,6 +1,6 @@
 [Landing Page](https://github.com/zediious/galacticdrive/wiki)
 
-> ## Playing Galactic Drive
+> ## **Playing Galactic Drive**
 
 - WIP
 
