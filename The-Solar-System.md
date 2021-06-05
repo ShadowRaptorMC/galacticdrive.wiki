@@ -21,13 +21,13 @@ Humanity nuclear garbage depot, open 24/7. Might still be habitable...
 
 ## The Moon (WIP)
 It was nice after the terraforming... until it blew up and became even better!
-ID: 130
-World: JED defined custom world.
+- ID: 130
+- World: JED defined custom world.
 
 ## Wasted
 Ravaged by War.
-ID: 107
-World: JED defined custom world.
+- ID: 107
+- World: JED defined custom world.
 
 ## Betweenlands
 Lost in time.
