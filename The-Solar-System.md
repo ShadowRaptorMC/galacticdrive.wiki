@@ -1,4 +1,4 @@
-### This is a rudimentary mapping/reference for the Galactic Drive Solar System, beyond viewing the `celestialObjects-default.xml` file directly.
+### This is a rudimentary mapping/reference for the Galactic Drive Solar System, beyond viewing the `celestialObjects-default.xml` file directly. An image version of this will be made when it is finalized.
 
 ## Earth
 The age of the Zombie is here, space is much safer.
