@@ -2,7 +2,7 @@
 
 > ## Playing Galactic Drive
 
-- WIP
+- [The Solar System](https://github.com/zediious/galacticdrive/wiki/The-Solar-System)
 
 > ## Changelogs
 
