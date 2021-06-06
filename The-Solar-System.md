@@ -6,33 +6,17 @@ The age of the zombie will never pass!
 - World: overworld
 - Parasites: Adapted Summoner and Overseer
 
-## Mercury
-Still a bit cold... not.
-- ID: -1
-- World: hell (Nether Overload)
-- Parasites: Arachnida and Yelloweye
-
-## Pluto
-Some are born...to the endless night.
-- ID: 1
-- World: The End
-- Parasites: Parasites do not spawn on Pluto
-
 ## Venus
 Humans made a mistake using this planet as their nuclear waste depot...
 - ID: 4598
 - World: nuclearwasteland
 - Parasites: ALL the parasites
 
-## The Moon (WIP)
-It was nice after the terraforming... until it blew up and became even better!
-- ID: 130
-- World: JED defined custom world.
-
-## Wasted
-Ravaged by War.
-- ID: 107
-- World: JED defined custom world.
+## Mercury
+Still a bit cold... not.
+- ID: -1
+- World: hell (Nether Overload)
+- Parasites: Arachnida and Yelloweye
 
 ## Betweenlands
 Something in the air keeps the parasites away, to say nothing of the local residents.
@@ -51,3 +35,19 @@ Space-Camel un-paradise.
 - ID: 17
 - World: Atum
 - Parasites: Adapted Manducator and Vigilante
+
+## Pluto
+Some are born...to the endless night.
+- ID: 1
+- World: The End
+- Parasites: Parasites do not spawn on Pluto
+
+## The Moon (WIP)
+It was nice after the terraforming... until it blew up and became even better!
+- ID: 130
+- World: JED defined custom world.
+
+## Wasted
+Ravaged by War.
+- ID: 107
+- World: JED defined custom world.
