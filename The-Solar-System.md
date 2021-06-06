@@ -47,7 +47,7 @@ It was nice after the terraforming... until it blew up and became even better!
 - ID: 130
 - World: JED defined custom world.
 
-## Wasted
+## Wasted (WIP)
 Ravaged by War.
 - ID: 107
 - World: JED defined custom world.
