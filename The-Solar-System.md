@@ -18,12 +18,6 @@ Still a bit cold... not.
 - World: hell (Nether Overload)
 - Parasites: Arachnida and Yelloweye
 
-## Betweenlands
-Something in the air keeps the parasites away, to say nothing of the local residents.
-- ID: 20
-- World: thebetweenlands
-- Parasites: Parasites do not spawn on Betweenlands
-
 ## Tropics
 Not the vacation you were expecting.
 - ID: -127
@@ -35,6 +29,12 @@ Space-Camel un-paradise.
 - ID: 17
 - World: Atum
 - Parasites: Adapted Manducator and Vigilante
+
+## Betweenlands
+Something in the air keeps the parasites away, to say nothing of the local residents.
+- ID: 20
+- World: thebetweenlands
+- Parasites: Parasites do not spawn on Betweenlands
 
 ## Pluto
 Some are born...to the endless night.
