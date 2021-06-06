@@ -13,6 +13,7 @@ Still a bit cold... not.
 - Parasites: Arachnida and Yelloweye
 
 ## Pluto
+Some are born...to the endless night.
 - ID: 1
 - World: The End
 - Parasites: Parasites do not spawn on Pluto
