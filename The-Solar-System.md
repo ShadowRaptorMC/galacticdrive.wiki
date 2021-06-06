@@ -1,7 +1,7 @@
 ### This is a rudimentary mapping/reference for the Galactic Drive Solar System, beyond viewing the `celestialObjects-default.xml` file directly. An image version of this will be made when it is finalized.
 
 ## Earth
-The age of the Zombie is here, space is much safer.
+The age of the zombie will never pass!
 - ID: 0
 - World: overworld
 
@@ -15,7 +15,7 @@ Still a bit cold... not.
 - World: The End
 
 ## Venus
-Humanity nuclear garbage depot, open 24/7. Might still be habitable...
+Humans made a mistake using this planet as their nuclear waste depot...
 - ID: 4598
 - World: nuclearwasteland
 
@@ -30,7 +30,7 @@ Ravaged by War.
 - World: JED defined custom world.
 
 ## Betweenlands
-Lost in time.
+Something in the air keeps the parasites away, to say nothing of the local residents.
 - ID: 20
 - World: thebetweenlands
 
