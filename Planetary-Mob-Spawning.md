@@ -1,6 +1,7 @@
 ### Galactic Drive Planetary Mob Spawning
-** "Betweenlands" and "Pluto" do not spawn any parasites **
-** Specific "The Moon" and "Wasted" parasites undecided **
+
+**"Betweenlands" and "Pluto" do not spawn any parasites**
+**Specific "The Moon" and "Wasted" parasites undecided**
 
 ## All planets. Assimilated parasites can transform into primitive parasites after getting kills, so after staying in an area for some time there will be a wider variety on each planet.
 - Assimilated Mobs
