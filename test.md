@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html>
         <!–– Celestial Object Viewer v0.2.5––>
         <!–– Written by Daniel Comstock 04/19/2020 ––>
