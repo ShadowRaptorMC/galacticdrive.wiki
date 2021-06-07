@@ -1,9 +1,13 @@
-### Galactic Drive Planetary Mob Spawning
+This is a list of the added mob spawns for each dimension. Keep in mind that Assimilated parasites can transform into primitive parasites after getting kills, so after staying in an area for some time there will be a wider variety on each planet.
 
 **"Betweenlands" and "Pluto" do not spawn any parasites**
 **Specific "The Moon" and "Wasted" parasites undecided**
 
-## All planets. Assimilated parasites can transform into primitive parasites after getting kills, so after staying in an area for some time there will be a wider variety on each planet.
+
+***
+
+
+## Solar System-wide Spawns.
 - Assimilated Mobs
 - Rupter
 - Heavy and Flying Carrier
