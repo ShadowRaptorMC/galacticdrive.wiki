@@ -51,3 +51,12 @@
 ## Hilund
 - Adapted Reeker
 - Ferrous Wroughtnaut
+
+## Pluto
+- Mob spawning not yet altered
+
+## The Moon (WIP)
+- Mob spawning not yet altered
+
+## Wasted (WIP)
+- Mob spawning not yet altered
