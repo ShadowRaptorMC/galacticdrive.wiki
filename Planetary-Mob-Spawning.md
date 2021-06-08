@@ -12,6 +12,11 @@
 - Rupter
 - Heavy and Flying Carrier
 
+## Earth
+- Overseer
+- Adapted Summoner
+- Techguns overworld spawns/structures. Mobs spawn all times of the day.
+
 ## Venus
 - ALL parasites defined in this page spawn here, including the following four unique spawns;
 	- Beckons will forcefully spawn here rather than just on parasite death. Infestation!
@@ -19,26 +24,24 @@
 	- Warden
 	- Light Bomber
 
-## Earth
-- Overseer
-- Adapted Summoner
-- Techguns overworld spawns/structures. Mobs spawn all times of the day.
-
 ## Mercury
 - Adapted Arachnida
 - Adapted Yelloweye
 - Cyberdemon/Pigman Soldiers
 - Naga
 
+## Tropics
+- Adapted Reeker
+- Adapted Longarms
+- Folliath
+
 ## Atum
 - Vigilante
 - Adapted Manducator
 - Increased Brigand/Barbarian spawns.
 
-## Tropics
-- Adapted Reeker
-- Adapted Longarms
-- Folliath
+## Betweenlands
+- Mob spawning not yet altered
 
 ## Glacia
 - Adapted Longarms
