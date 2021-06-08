@@ -34,6 +34,11 @@
 - Adapted Reeker
 - Adapted Longarms
 - Folliath
+- Lycanite Arisaur
+- Lycanite Aspid
+- Lycanite Chupacabra
+- Lycanite Herma
+- Lycanite Triffid
 
 ## Atum
 - Vigilante
