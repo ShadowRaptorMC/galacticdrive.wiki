@@ -39,6 +39,7 @@
 - Lycanite Chupacabra
 - Lycanite Herma
 - Lycanite Triffid
+- REMOVED Tropicraft Iguana
 
 ## Atum
 - Vigilante
