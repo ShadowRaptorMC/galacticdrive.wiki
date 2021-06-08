@@ -1,4 +1,4 @@
-## [CLICK HERE](https://www.shadowraptornetwork.com/solarmap) for an always updated map of the Solar System
+## [CLICK HERE](https://www.shadowraptornetwork.com/solarmap){:target="_blank"} for an always updated map of the Solar System
 
 ### The Galactic Drive Solar System! Listed are the planets one can visit (and get killed at), as well as some extra information about each planet.
 
