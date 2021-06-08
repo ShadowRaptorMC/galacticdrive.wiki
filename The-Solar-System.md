@@ -1,6 +1,6 @@
 ## [CLICK HERE](https://solarmap.shadowraptor.net/Solar%20System%20Map.html) for an always updated map of the Solar System
 
-### The Galactic Drive Solar System! Listed are the planets one can visit, as well as some extra information about each planet.
+### The Galactic Drive Solar System! Listed are the planets one can visit (and get killed at), as well as some extra information about each planet.
 
 ## Earth
 The age of the zombie will never pass!
