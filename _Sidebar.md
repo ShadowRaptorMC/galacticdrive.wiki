@@ -3,6 +3,7 @@
 > ## Playing Galactic Drive
 
 - [The Solar System](https://github.com/zediious/galacticdrive/wiki/The-Solar-System)
+- [Planetary Mob Spawning](https://github.com/zediious/galacticdrive/wiki/Planetary-Mob-Spawning)
 
 > ## Changelogs
 
