@@ -1,4 +1,6 @@
-### The Galactic Drive Solar System is infested with Parasites! Listed are the planets one can visit, as well as the parasites they will expect to find there. Also listed is extra information about each planet. An image version of this will be made when it is finalized.
+## [CLICK HERE](https://solarmap.shadowraptor.net/Solar%20System%20Map.html) for an always updated map of the Solar System
+
+### The Galactic Drive Solar System! Listed are the planets one can visit, as well as some extra information about each planet.
 
 ## Earth
 The age of the zombie will never pass!
