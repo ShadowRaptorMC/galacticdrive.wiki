@@ -43,7 +43,7 @@
 
 ## Atum
 - Vigilante
-- Adapted Manducator
+- Adapted Manducater
 - Increased Brigand/Barbarian spawns.
 
 ## Betweenlands
