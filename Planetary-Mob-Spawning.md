@@ -35,11 +35,11 @@
 - Adapted Longarms
 - Folliath
 - Lycanite Arisaur
+- Lycanite Feradon
 - Lycanite Aspid
 - Lycanite Chupacabra
 - Lycanite Herma
 - Lycanite Triffid
-- REMOVED Tropicraft Iguana
 
 ## Atum
 - Vigilante
