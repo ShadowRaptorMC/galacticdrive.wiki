@@ -38,7 +38,7 @@ Something in the air keeps the parasites away, to say nothing of the local resid
 - World: The Betweenlands
 
 ## Glacia
-Once an economic powerhouse, but the stock market froze.
+A frozen waste, with more dangers than one.
 - ID: 111
 - World: JED Defined RTG Ice Spikes/Frozen Rivers
 
