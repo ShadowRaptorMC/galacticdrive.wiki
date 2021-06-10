@@ -51,8 +51,9 @@
 
 ## Glacia
 - Adapted Longarms
-- Adapted Yelloweye
 - Frostmaw
+- Lycanite Maug
+- Lycanite Frostweaver
 
 ## Hilund
 - Adapted Reeker
