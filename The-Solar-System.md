@@ -2,7 +2,7 @@
 
 ### The Galactic Drive Solar System! Listed are the planets one can visit (and get killed at), as well as some extra information about each planet.
 
-## Roika (Spawn Planet, in progress and not feature complete)
+## Roika (Spawn Planet) (WIP)
 Just another day...right?
 - ID: -500
 - World: JED Defined RTG Forest Biome
@@ -12,7 +12,7 @@ The age of the zombie will never pass!
 - ID: 0
 - World: overworld
 
-## Venus (Parasite Hive, in progress and not feature complete)
+## Venus (Parasite Hive) (WIP)
 Humans made a mistake using this planet as their nuclear waste depot...
 - ID: 4598
 - World: nuclearwasteland
