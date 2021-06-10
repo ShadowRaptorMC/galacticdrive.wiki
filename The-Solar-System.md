@@ -2,7 +2,7 @@
 
 ### The Galactic Drive Solar System! Listed are the planets one can visit (and get killed at), as well as some extra information about each planet.
 
-##Roika (Spawn Planet)
+## Roika (Spawn Planet)
 Just another day...right?
 - ID: -500
 - World: JED Defined RTG Forest Biome
