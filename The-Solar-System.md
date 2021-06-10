@@ -2,6 +2,11 @@
 
 ### The Galactic Drive Solar System! Listed are the planets one can visit (and get killed at), as well as some extra information about each planet.
 
+##Roika (Spawn Planet)
+Just another day...right?
+- ID: -500
+- World: JED Defined RTG Forest Biome
+
 ## Earth
 The age of the zombie will never pass!
 - ID: 0
@@ -15,7 +20,7 @@ Humans made a mistake using this planet as their nuclear waste depot...
 ## Mercury
 Still a bit cold... not.
 - ID: -1
-- World: hell (Nether Overload)
+- World: The Nether (Nether Overload)
 
 ## Tropics
 Not the vacation you were expecting.
@@ -30,12 +35,12 @@ Space-Camel un-paradise.
 ## Betweenlands
 Something in the air keeps the parasites away, to say nothing of the local residents.
 - ID: 20
-- World: thebetweenlands
+- World: The Betweenlands
 
 ## Glacia
 Once an economic powerhouse, but the stock market froze.
 - ID: 111
-- World: LOST-Atlantis
+- World: JED Defined RTG Ice Spikes/Frozen Rivers
 
 ## Hilund
 Evidence of nuclear destruction everywhere...
@@ -50,9 +55,9 @@ Some are born...to the endless night.
 ## The Moon (WIP)
 It was nice after the terraforming... until it blew up and became even better!
 - ID: 130
-- World: JED defined custom world.
+- World: none
 
 ## Wasted (WIP)
 Ravaged by War.
 - ID: 107
-- World: JED defined custom world.
+- World: JED defined custom world. (empty)
