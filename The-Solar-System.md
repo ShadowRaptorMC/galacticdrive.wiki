@@ -12,7 +12,7 @@ The age of the zombie will never pass!
 - ID: 0
 - World: overworld
 
-## Venus
+## Venus (Parasite Hive, in progress and not feature complete)
 Humans made a mistake using this planet as their nuclear waste depot...
 - ID: 4598
 - World: nuclearwasteland
