@@ -2,6 +2,7 @@
 
 > ## Playing Galactic Drive
 
+- [First Spawn](https://github.com/zediious/galacticdrive/wiki/First-Spawn)
 - [The Solar System](https://github.com/zediious/galacticdrive/wiki/The-Solar-System)
 - [Planetary Mob Spawning](https://github.com/zediious/galacticdrive/wiki/Planetary-Mob-Spawning)
 
