@@ -58,6 +58,7 @@
 ## Hilund
 - Feral Ghoul
 - Adapted Reeker
+- Warden
 - Lycanite Geist
 - Lycanite Calpod
 - Lycanite Kobold
