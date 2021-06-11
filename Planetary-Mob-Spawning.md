@@ -56,8 +56,11 @@
 - Lycanite Frostweaver
 
 ## Hilund
+- Feral Ghoul
 - Adapted Reeker
-- Ferrous Wroughtnaut
+- Lycanite Geist
+- Lycanite Calpod
+- Lycanite Kobold
 
 ## Pluto
 - Mob spawning not yet altered
