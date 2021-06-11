@@ -5,7 +5,7 @@
 ## Roika (Spawn Planet) (WIP)
 Just another day...right?
 - ID: -500
-- World: JED Defined RTG Forest Biome
+- World: JED Defined RTG Biomes'o'Plenty Grove Biome
 
 ## Earth
 The age of the zombie will never pass!
