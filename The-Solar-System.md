@@ -7,10 +7,10 @@ Just another day...right?
 - ID: -500
 - World: JED Defined RTG Biomes'o'Plenty Grove Biome
 
-## Earth
+## Earth (WIP)
 The age of the zombie will never pass!
 - ID: 0
-- World: overworld
+- World: RTG overworld
 
 ## Venus (Parasite Hive) (WIP)
 Humans made a mistake using this planet as their nuclear waste depot...
