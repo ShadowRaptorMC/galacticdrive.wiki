@@ -21,7 +21,6 @@
 - ALL parasites defined in this page spawn here, including the following four unique spawns;
 	- Beckons will forcefully spawn here rather than just on parasite death. Infestation!
 	- Bolster
-	- Warden
 	- Light Bomber
 
 ## Mercury
