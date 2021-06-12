@@ -1,0 +1,76 @@
+# Galactic Drive Ore Distribution
+**This section of the modpack/wiki is in development, nothing here is final**
+
+ Any ores or materials listed under an entry generate there. Some ores generate on two planets.
+ 
+All vanilla ores and copper/tin generate on all planets
+
+## To-Add
+- Extreme Reactors
+	- Yellorite <bigreactors:oreyellorite>
+	- Benitoite <bigreactors:orebenitoite>
+	- Anglesite <bigreactors:oreanglesite>
+- Certus Quartz
+	- <appliedenergistics2:quartz_ore>
+	- <appliedenergistics2:charged_quartz_ore>
+- Osmium (Asteroid)
+	- <mekanism:oreblock> (no meta)
+- Destablized Redstone
+	- <thermalfoundation:ore_fluid:2>
+- Mana Infused Ore
+	- <thermalfoundation:ore:8>
+- BOP Ores (Disable completely)
+	- <biomesoplenty:gem_ore:2>
+	- <biomesoplenty:biome_block>
+	- <biomesoplenty:gem_ore:1>
+	- <biomesoplenty:gem_ore:3>
+	- <biomesoplenty:gem_ore:4>
+	- <biomesoplenty:gem_ore:5>
+	- <biomesoplenty:gem_ore:6>
+	- <biomesoplenty:gem_ore:7>
+- Nuclearcraft Ores
+	- Thorium <nuclearcraft:ore:3>
+	- Uranium <nuclearcraft:ore:4>
+	- Boron <nuclearcraft:ore:5>
+	- Lithium <nuclearcraft:ore:6>
+	- Magnesium <nuclearcraft:ore:7>
+	
+## Planetary Distribution
+
+### Roika
+Undecided
+
+### Earth
+- Naquadah Ore
+- Nickel
+
+### Venus
+- Aluminum
+
+### Mercury
+- Cobalt and Ardite
+
+### Tropics
+- Tropicraft ores/gems
+
+### Atum
+- Silver
+- Bone ore
+
+### Betweenlands
+- Betweenlands ores/gems
+
+### Glacia
+- Aluminum
+
+### Hilund
+- Lead
+- Nickel
+
+### Pluto
+Undecided
+
+## Asteroid Exclusives
+These will only generate inside of asteroids found in space. Mining Lasers!
+- Osmium
+- Platinum
