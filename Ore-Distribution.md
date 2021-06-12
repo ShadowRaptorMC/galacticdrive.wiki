@@ -7,9 +7,7 @@ All vanilla ores and copper/tin generate on all planets
 
 ## To-Add
 - Extreme Reactors
-	- Yellorite <bigreactors:oreyellorite>
-	- Benitoite <bigreactors:orebenitoite>
-	- Anglesite <bigreactors:oreanglesite>
+	- Yellorite <bigreactors:oreyellorite> (maybe move from Earth)
 - Certus Quartz
 	- <appliedenergistics2:quartz_ore>
 	- <appliedenergistics2:charged_quartz_ore>
@@ -43,12 +41,14 @@ Undecided
 ### Earth
 - Naquadah Ore
 - Nickel
+- Yellorite
 
 ### Venus
 - Aluminum
 
 ### Mercury
 - Cobalt and Ardite
+- Benitoite
 
 ### Tropics
 - Tropicraft ores/gems
@@ -68,7 +68,7 @@ Undecided
 - Nickel
 
 ### Pluto
-Undecided
+- Anglesite
 
 ## Asteroid Exclusives
 These will only generate inside of asteroids found in space. Mining Lasers!
