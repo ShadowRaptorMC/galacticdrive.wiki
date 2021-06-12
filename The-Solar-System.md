@@ -17,37 +17,37 @@ Humans made a mistake using this planet as their nuclear waste depot...
 - ID: 4598
 - World: nuclearwasteland
 
-## Mercury
+## Mercury (WIP)
 Still a bit cold... not.
 - ID: -1
 - World: The Nether (Nether Overload)
 
-## Tropics
+## Tropics (WIP)
 Not the vacation you were expecting.
 - ID: -127
 - World: Tropicraft
 
-## Atum
+## Atum (WIP)
 Space-Camel un-paradise.
 - ID: 17
 - World: Atum
 
-## Betweenlands
+## Betweenlands (WIP)
 Something in the air keeps the parasites away, to say nothing of the local residents.
 - ID: 20
 - World: The Betweenlands
 
-## Glacia
+## Glacia (WIP)
 A frozen waste, with more dangers than one.
 - ID: 111
 - World: JED Defined RTG Ice Spikes/Frozen Rivers
 
-## Hilund
+## Hilund (WIP)
 Evidence of nuclear destruction everywhere...
 - ID: 112
 - World: LOST-Wasteland
 
-## Pluto
+## Pluto (WIP)
 Some are born...to the endless night.
 - ID: 1
 - World: The End
