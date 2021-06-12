@@ -11,6 +11,7 @@
 - Assimilated Mobs
 - Rupter
 - Heavy and Flying Carrier
+- Dreadnaught! (very rare)
 
 ## Earth
 - Overseer
