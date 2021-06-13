@@ -15,7 +15,7 @@ The age of the zombie will never pass!
 ## Venus (Parasite Hive) (WIP)
 Humans made a mistake using this planet as their nuclear waste depot...
 - ID: 4598
-- World: nc_wasteland
+- World: JED Defined SRParasites Infested Plains Biome
 
 ## Mercury (WIP)
 Still a bit cold... not.
