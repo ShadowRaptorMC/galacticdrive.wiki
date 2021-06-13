@@ -43,8 +43,11 @@
 
 ## Atum
 - Vigilante
-- Adapted Manducater
+- Adapted Manducator
 - Increased Brigand/Barbarian spawns.
+- Lycanite Cryptkeeper
+- Lycanite Roc
+- Lycanite Sutiramu
 
 ## Betweenlands
 - Mob spawning not yet altered
