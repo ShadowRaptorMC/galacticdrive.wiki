@@ -20,6 +20,7 @@
 
 ## Venus
 - ALL parasites defined in this page spawn here, including the following four unique spawns;
+        - Stage IV Beckons uniquely spawn here in Parasite Hive structures.
 	- Beckons will forcefully spawn here rather than just on parasite death. Infestation!
 	- Bolster
 	- Light Bomber
@@ -54,6 +55,7 @@
 
 ## Glacia
 - Adapted Longarms
+- Adapted Yelloweye
 - Frostmaw
 - Lycanite Maug
 - Lycanite Frostweaver
