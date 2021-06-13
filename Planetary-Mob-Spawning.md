@@ -20,10 +20,10 @@
 
 ## Venus
 - ALL parasites defined in this page spawn here, including the following four unique spawns;
-        - Stage IV Beckons uniquely spawn here in Parasite Hive structures.
-	- Beckons will forcefully spawn here rather than just on parasite death. Infestation!
-	- Bolster
-	- Light Bomber
+     - Stage IV Beckons uniquely spawn here in Parasite Hive structures.
+     - Beckons will forcefully spawn here rather than just on parasite death. Infestation!
+     - Bolster
+     - Light Bomber
 
 ## Mercury
 - Adapted Arachnida
