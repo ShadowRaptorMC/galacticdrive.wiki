@@ -32,6 +32,7 @@
 - Naga
 
 ## Tropics
+- Barako the Sun God (Modified Structure)
 - Adapted Reeker
 - Adapted Longarms
 - Folliath
