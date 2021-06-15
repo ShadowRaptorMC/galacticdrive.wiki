@@ -32,6 +32,9 @@ All vanilla ores and copper/tin generate on all planets
 	- Boron <nuclearcraft:ore:5>
 	- Lithium <nuclearcraft:ore:6>
 	- Magnesium <nuclearcraft:ore:7>
+- Techguns Titanium
+        - <techguns:basicore:3>
+              - Current plan is to make Titanium drop from Cyberdemons with player-kills only, but undecided.
 	
 ## Planetary Distribution
 
