@@ -43,6 +43,7 @@ Undecided
 
 ### Earth
 - Nickel
+- Certus Quartz (Much rarer than Glacia)
 - Yellorite
 
 ### Venus
