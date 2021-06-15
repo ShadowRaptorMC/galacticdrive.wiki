@@ -10,7 +10,7 @@ All vanilla ores and copper/tin generate on all planets
 	- Yellorite <bigreactors:oreyellorite> (maybe move from Earth)
 - Certus Quartz
 	- <appliedenergistics2:quartz_ore>
-	- <appliedenergistics2:charged_quartz_ore>
+	- <appliedenergistics2:charged_quartz_ore> (Asteroids Only)
 - Osmium (Asteroid)
 	- <mekanism:oreblock> (no meta)
 - Destablized Redstone
@@ -42,11 +42,11 @@ All vanilla ores and copper/tin generate on all planets
 Undecided
 
 ### Earth
-- Naquadah Ore
 - Nickel
 - Yellorite
 
 ### Venus
+- Naquadah Ore
 - Aluminum
 
 ### Mercury
@@ -65,6 +65,7 @@ Undecided
 
 ### Glacia
 - Aluminum
+- Certus Quartz
 
 ### Hilund
 - Lead
@@ -77,3 +78,4 @@ Undecided
 These will only generate inside of asteroids found in space. Mining Lasers!
 - Osmium
 - Platinum
+- Charged Certus Quartz
