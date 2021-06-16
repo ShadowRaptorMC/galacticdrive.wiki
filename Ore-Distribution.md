@@ -9,8 +9,8 @@ All vanilla ores and copper/tin generate on all planets
 **JEI will show ore distributions**
 
 ### Roika
-Vanilla Ores
-Copper and Tin
+- Vanilla Ores
+- Copper and Tin
 
 ### Earth
 - Emerald
