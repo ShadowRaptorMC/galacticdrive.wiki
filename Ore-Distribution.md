@@ -49,4 +49,5 @@ These ores will generate inside of asteroids found in space. Mining Lasers!
 - Copper and Tin
 - Osmium
 - Platinum
+- Nuclearcraft Ores (Might be temporary)
 - Charged Certus Quartz
