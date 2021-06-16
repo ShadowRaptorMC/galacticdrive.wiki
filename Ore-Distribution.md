@@ -9,9 +9,11 @@ All vanilla ores and copper/tin generate on all planets
 **JEI will show ore distributions**
 
 ### Roika
-Undecided
+Vanilla Ores
+Copper and Tin
 
 ### Earth
+- Emerald
 - Nickel
 - Yellorite
 
@@ -25,9 +27,10 @@ Undecided
 - Energized Glowstone
 
 ### Tropics
-- Zircon, Azurite, Eudialyte
+- Zircon, Azurite, and Eudialyte Crystals
 
 ### Atum
+- Emerald
 - Silver
 - Bone ore
 
