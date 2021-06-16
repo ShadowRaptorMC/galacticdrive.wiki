@@ -31,6 +31,7 @@ Undecided
 
 ### Betweenlands
 - Betweenlands ores/gems
+- Destablized Redstone
 
 ### Glacia
 - Aluminum
