@@ -6,6 +6,7 @@
 All vanilla ores and copper/tin generate on all planets
 	
 ## Planetary Distribution
+**JEI will show ore distributions**
 
 ### Roika
 Undecided
@@ -21,16 +22,17 @@ Undecided
 ### Mercury
 - Cobalt and Ardite
 - Benitoite
+- Energized Glowstone
 
 ### Tropics
-- Tropicraft ores/gems
+- Zircon, Azurite, Eudialyte
 
 ### Atum
 - Silver
 - Bone ore
 
 ### Betweenlands
-- Betweenlands ores/gems
+- Crimson, Aqua, and Green Middle Gems
 - Destablized Redstone
 
 ### Glacia
@@ -43,12 +45,15 @@ Undecided
 
 ### Pluto
 - Anglesite
+- Resonant Ender
 
 ## Asteroids
 These ores will generate inside of asteroids found in space. Mining Lasers!
 - All vanilla ores
 - Copper and Tin
+- Aluminum, Lead, Silver, Nickel VERY RARELY
+- Energized Redstone (Rarely)
 - Osmium
-- Platinum
-- Nuclearcraft Ores (Might be temporary)
 - Charged Certus Quartz
+- Platinum (not yet implemented)
+- Thorium, Uranium, Boron, Lithium, Magnesium (might be temporary)
