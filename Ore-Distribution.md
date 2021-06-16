@@ -43,7 +43,6 @@ Undecided
 
 ### Earth
 - Nickel
-- Certus Quartz (Much rarer than Glacia)
 - Yellorite
 
 ### Venus
@@ -75,8 +74,10 @@ Undecided
 ### Pluto
 - Anglesite
 
-## Asteroid Exclusives
-These will only generate inside of asteroids found in space. Mining Lasers!
+## Asteroids
+These ores will generate inside of asteroids found in space. Mining Lasers!
+- All vanilla ores
+- All Thermal ores (low weights, may remove most)
 - Osmium
 - Platinum
 - Charged Certus Quartz
