@@ -30,6 +30,8 @@
 - Adapted Yelloweye
 - Cyberdemon/Pigman Soldiers
 - Naga
+- Lycanite Afrit
+- Lycanite Volcan
 
 ## Tropics
 - Barako the Sun God (Modified Structure)
