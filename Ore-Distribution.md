@@ -11,10 +11,10 @@ All vanilla ores and copper/tin generate on all planets
 - Certus Quartz
 	- <appliedenergistics2:quartz_ore>
 	- <appliedenergistics2:charged_quartz_ore> (Asteroids Only)
-- Osmium (Asteroid)
-	- <mekanism:oreblock> (no meta)
-- Destablized Redstone
-	- <thermalfoundation:ore_fluid:2>
+- Thermal Clathrates
+	- Redstone <thermalfoundation:ore_fluid:2>
+        - Glowstone <thermalfoundation:ore_fluid:3>
+        - Ender  <thermalfoundation:ore_fluid:4>
 - Mana Infused Ore
 	- <thermalfoundation:ore:8>
 - BOP Ores (Disable completely)
