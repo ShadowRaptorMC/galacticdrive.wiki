@@ -1,6 +1,6 @@
 ![Pack Map](https://i.imgur.com/QtdsuwA.png)
 
-### The Galactic Drive Solar System! Listed are the planets one can visit (and get killed at), along with Mob Spawns and Ore Distributions for each planet. The following mobs and all vanilla ores/copper/tin spawn on all planets in the Solar System.
+### The Galactic Drive Solar System is a hostile place, swarmed with parasites! Listed are the planets one can visit (and get killed at), along with Mob Spawns and Ore Distributions for each planet. All vanilla ores, Copper, and Tin generate everywhere, including asteroids. The following mobs spawn on all planets in the Solar System.
 
 ### Solar System-wide Spawns.
 - Assimilated Mobs
