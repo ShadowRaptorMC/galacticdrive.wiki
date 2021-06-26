@@ -1,6 +1,12 @@
 ![Pack Map](https://i.imgur.com/QtdsuwA.png)
 
-### The Galactic Drive Solar System! Listed are the planets one can visit (and get killed at), as well as some extra information about each planet.
+### The Galactic Drive Solar System! Listed are the planets one can visit (and get killed at), along with Mob Spawns and Ore Distributions for each planet. The following mobs and all vanilla ores/copper/tin spawn on all planets in the Solar System.
+
+### Solar System-wide Spawns.
+- Assimilated Mobs
+- Rupter
+- Heavy and Flying Carrier
+- Dreadnaught! (very rare)
 
 ## Roika (Spawn Planet) (WIP)
 Just another day...right?
