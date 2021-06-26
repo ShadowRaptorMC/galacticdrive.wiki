@@ -3,7 +3,7 @@
 > ## Playing Galactic Drive
 
 - [Beginning the Modpack](https://github.com/zediious/galacticdrive/wiki/First-Spawn)
-- [The Solar System (Mobs, Ores, other info](https://github.com/zediious/galacticdrive/wiki/The-Solar-System)
+- [The Solar System](https://github.com/zediious/galacticdrive/wiki/The-Solar-System)
 
 > ## Changelogs
 
