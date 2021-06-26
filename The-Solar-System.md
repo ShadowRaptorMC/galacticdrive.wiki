@@ -8,6 +8,8 @@
 - Heavy and Flying Carrier
 - Dreadnaught! (very rare)
 
+Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimilated parasites can transform into primitive parasites after getting kills, so after staying in an area for some time there will be a wider variety on each planet.
+
 ## Roika (Spawn Planet) (WIP)
 Just another day...right?
 - ID: -500
