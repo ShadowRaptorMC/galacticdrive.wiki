@@ -160,7 +160,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 ## The Moon (WIP)
 ### It was nice after the terraforming... until it blew up and became even better!
 - ID: 130
-- World: none
+- World: _Not fully defined_
 ### Mob Spawns
 - _Not fully defined_
 ### Ores
