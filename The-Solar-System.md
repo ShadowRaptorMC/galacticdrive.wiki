@@ -7,6 +7,15 @@
 - Rupter
 - Heavy and Flying Carrier
 - Dreadnaught! (very rare)
+### These ores will generate inside of asteroids found in space. Mining Lasers!
+- All vanilla ores
+- Copper and Tin
+- Aluminum, Lead, Silver, Nickel VERY RARELY
+- Energized Redstone (Rarely)
+- Osmium
+- Charged Certus Quartz
+- Platinum (not yet implemented)
+- Thorium, Uranium, Boron, Lithium, Magnesium (might be temporary)
 
 Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimilated parasites can transform into primitive parasites after getting kills, so after staying in an area for some time there will be a wider variety on each planet.
 
@@ -16,6 +25,9 @@ Just another day...right?
 - World: JED Defined RTG Biomes'o'Plenty Grove Biome
 ### Mob Spawns
 - _Not fully defined_
+### Ores
+- Vanilla Ores
+- Copper and Tin
 
 ## Earth (WIP)
 The age of the zombie will never pass!
@@ -25,6 +37,10 @@ The age of the zombie will never pass!
 - Overseer
 - Adapted Summoner
 - Techguns overworld spawns/structures. Mobs spawn all times of the day.
+### Ores
+- Emerald
+- Nickel
+- Yellorite
 
 
 ## Venus (Parasite Hive) (WIP)
@@ -36,6 +52,9 @@ Humans made a mistake using this planet as their nuclear waste depot...
 - Beckons will forcefully spawn here rather than just on parasite death. Infestation!
 - Bolster
 - Light Bomber
+### Ores
+- Naquadah Ore
+- Aluminum
 
 ## Mercury (WIP)
 Still a bit cold... not.
@@ -48,6 +67,10 @@ Still a bit cold... not.
 - Naga
 - Lycanite Afrit
 - Lycanite Volcan
+### Ores
+- Cobalt and Ardite
+- Benitoite
+- Energized Glowstone
 
 ## Tropics (WIP)
 Not the vacation you were expecting.
@@ -64,6 +87,8 @@ Not the vacation you were expecting.
 - Lycanite Chupacabra
 - Lycanite Herma
 - Lycanite Triffid
+### Ores
+- Zircon, Azurite, and Eudialyte Crystals
 
 ## Atum (WIP)
 Space-Camel un-paradise.
@@ -76,6 +101,10 @@ Space-Camel un-paradise.
 - Lycanite Cryptkeeper
 - Lycanite Roc
 - Lycanite Sutiramu
+### Ores
+- Emerald
+- Silver
+- Bone ore
 
 ## Betweenlands (WIP)
 Something in the air keeps the parasites away, to say nothing of the local residents.
@@ -83,6 +112,9 @@ Something in the air keeps the parasites away, to say nothing of the local resid
 - World: The Betweenlands
 ### Mob Spawns
 - _Not fully defined_
+### Ores
+- Crimson, Aqua, and Green Middle Gems
+- Destablized Redstone
 
 ## Glacia (WIP)
 A frozen waste, with more dangers than one.
@@ -94,6 +126,9 @@ A frozen waste, with more dangers than one.
 - Frostmaw
 - Lycanite Maug
 - Lycanite Frostweaver
+### Ores
+- Aluminum
+- Certus Quartz
 
 ## Hilund (WIP)
 Evidence of nuclear destruction everywhere...
@@ -106,6 +141,9 @@ Evidence of nuclear destruction everywhere...
 - Lycanite Geist
 - Lycanite Calpod
 - Lycanite Kobold
+### Ores
+- Lead
+- Nickel
 
 ## Pluto (WIP)
 Some are born...to the endless night.
@@ -113,10 +151,15 @@ Some are born...to the endless night.
 - World: The End
 ### Mob Spawns
 - _Not fully defined_
+### Ores
+- Anglesite
+- Resonant Ender
 
 ## The Moon (WIP)
 It was nice after the terraforming... until it blew up and became even better!
 - ID: 130
 - World: none
 ### Mob Spawns
+- _Not fully defined_
+### Ores
 - _Not fully defined_
