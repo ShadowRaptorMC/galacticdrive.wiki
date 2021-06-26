@@ -20,7 +20,7 @@
 Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimilated parasites can transform into primitive parasites after getting kills, so after staying in an area for some time there will be a wider variety on each planet.
 
 ## Roika (Spawn Planet) (WIP)
-Just another day...right?
+### Just another day...right?
 - ID: -500
 - World: JED Defined RTG Biomes'o'Plenty Grove Biome
 ### Mob Spawns
@@ -30,7 +30,7 @@ Just another day...right?
 - Copper and Tin
 
 ## Earth (WIP)
-The age of the zombie will never pass!
+### The age of the zombie will never pass!
 - ID: 0
 - World: RTG overworld
 ### Mob Spawns
@@ -44,7 +44,7 @@ The age of the zombie will never pass!
 
 
 ## Venus (Parasite Hive) (WIP)
-Humans made a mistake using this planet as their nuclear waste depot...
+### Humans made a mistake using this planet as their nuclear waste depot...
 - ID: 4598
 - World: JED Defined SRParasites Infested Plains Biome
 ### Mob Spawns
@@ -57,7 +57,7 @@ Humans made a mistake using this planet as their nuclear waste depot...
 - Aluminum
 
 ## Mercury (WIP)
-Still a bit cold... not.
+### Still a bit cold... not.
 - ID: -1
 - World: The Nether (Nether Overload)
 ### Mob Spawns
@@ -73,7 +73,7 @@ Still a bit cold... not.
 - Energized Glowstone
 
 ## Tropics (WIP)
-Not the vacation you were expecting.
+### Not the vacation you were expecting.
 - ID: -127
 - World: Tropicraft
 ### Mob Spawns
@@ -91,7 +91,7 @@ Not the vacation you were expecting.
 - Zircon, Azurite, and Eudialyte Crystals
 
 ## Atum (WIP)
-Space-Camel un-paradise.
+### Space-Camel un-paradise.
 - ID: 17
 - World: Atum
 ### Mob Spawns
@@ -107,7 +107,7 @@ Space-Camel un-paradise.
 - Bone ore
 
 ## Betweenlands (WIP)
-Something in the air keeps the parasites away, to say nothing of the local residents.
+### Something in the air keeps the parasites away, to say nothing of the local residents.
 - ID: 20
 - World: The Betweenlands
 ### Mob Spawns
@@ -117,7 +117,7 @@ Something in the air keeps the parasites away, to say nothing of the local resid
 - Destablized Redstone
 
 ## Glacia (WIP)
-A frozen waste, with more dangers than one.
+### A frozen waste, with more dangers than one.
 - ID: 111
 - World: JED Defined RTG Ice Spikes/Frozen Rivers
 ### Mob Spawns
@@ -131,7 +131,7 @@ A frozen waste, with more dangers than one.
 - Certus Quartz
 
 ## Hilund (WIP)
-Evidence of nuclear destruction everywhere...
+### Evidence of nuclear destruction everywhere...
 - ID: 112
 - World: LOST-Wasteland
 ### Mob Spawns
@@ -146,7 +146,7 @@ Evidence of nuclear destruction everywhere...
 - Nickel
 
 ## Pluto (WIP)
-Some are born...to the endless night.
+### Some are born...to the endless night.
 - ID: 1
 - World: The End
 ### Mob Spawns
@@ -156,7 +156,7 @@ Some are born...to the endless night.
 - Resonant Ender
 
 ## The Moon (WIP)
-It was nice after the terraforming... until it blew up and became even better!
+### It was nice after the terraforming... until it blew up and became even better!
 - ID: 130
 - World: none
 ### Mob Spawns
