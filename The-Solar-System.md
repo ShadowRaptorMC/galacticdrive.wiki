@@ -1,4 +1,5 @@
 ![Pack Map](https://i.imgur.com/QtdsuwA.png)
+# Galactic Drive Solar System | Mob Spawning, Ore Distributions, and more!
 
 ### The Galactic Drive Solar System is a hostile place, swarmed with parasites! Listed are the planets one can visit (and get killed at), along with Mob Spawns and Ore Distributions for each planet. All vanilla ores, Copper, and Tin generate everywhere, including asteroids.
 ### The following mobs spawn on all planets in the Solar System.
