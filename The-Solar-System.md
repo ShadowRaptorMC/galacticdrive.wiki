@@ -45,7 +45,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Yellorite
 
 
-## Venus (Parasite Hive) (WIP)
+# Venus (Parasite Hive)
 ### Humans made a mistake using this planet as their nuclear waste depot...
 - ID: 4598
 - World: JED Defined SRParasites Infested Plains Biome
@@ -58,7 +58,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Naquadah Ore
 - Aluminum
 
-## Mercury (WIP)
+# Mercury
 ### Still a bit cold... not.
 - ID: -1
 - World: The Nether (Nether Overload)
@@ -74,7 +74,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Benitoite
 - Energized Glowstone
 
-## Tropics (WIP)
+# Tropics
 ### Not the vacation you were expecting.
 - ID: -127
 - World: Tropicraft
@@ -92,7 +92,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 ### Ores
 - Zircon, Azurite, and Eudialyte Crystals
 
-## Atum (WIP)
+# Atum
 ### Space-Camel un-paradise.
 - ID: 17
 - World: Atum
@@ -108,7 +108,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Silver
 - Bone ore
 
-## Betweenlands (WIP)
+# Betweenlands (WIP)
 ### Something in the air keeps the parasites away, to say nothing of the local residents.
 - ID: 20
 - World: The Betweenlands
@@ -118,7 +118,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Crimson, Aqua, and Green Middle Gems
 - Destablized Redstone
 
-## Glacia (WIP)
+# Glacia
 ### A frozen waste, with more dangers than one.
 - ID: 111
 - World: JED Defined RTG Ice Spikes/Frozen Rivers
@@ -132,7 +132,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Aluminum
 - Certus Quartz
 
-## Hilund (WIP)
+# Hilund
 ### Evidence of nuclear destruction everywhere...
 - ID: 112
 - World: LOST-Wasteland
@@ -147,7 +147,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Lead
 - Nickel
 
-## Pluto (WIP)
+# Pluto (WIP)
 ### Some are born...to the endless night.
 - ID: 1
 - World: The End
@@ -157,7 +157,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Anglesite
 - Resonant Ender
 
-## The Moon (WIP)
+# The Moon (WIP)
 ### It was nice after the terraforming... until it blew up and became even better!
 - ID: 130
 - World: _Not fully defined_
