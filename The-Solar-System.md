@@ -1,7 +1,7 @@
 ![Pack Map](https://i.imgur.com/QtdsuwA.png)
 # Galactic Drive Solar System
 
-# Mob Spawning, Ore Distributions, and more!
+### Mob Spawning, Ore Distributions, and more!
 
 `This section of the modpack/wiki is in development, nothing here is final`
 
