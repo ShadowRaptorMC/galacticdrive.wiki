@@ -72,7 +72,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Cyberdemon/Pigman Soldiers
 - Naga
 - Lycanite Afrit
-- Lycanite Volcan
+- Lycanite Volcan (Only at Nether Fortresses)
 ### Ores
 - Cobalt and Ardite
 - Benitoite
