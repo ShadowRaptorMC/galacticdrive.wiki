@@ -5,7 +5,7 @@
 
 `This section of the modpack/wiki is in development, nothing here is final`
 
-The Galactic Drive Solar System is a hostile place, swarmed with parasites! Listed are the planets one can visit (and get killed at), along with Mob Spawns and Ore Distributions for each planet. All vanilla ores, Copper, and Tin generate everywhere, including asteroids. Any ores or materials listed under a planet generate there. Some ores generate on two planets.
+The Galactic Drive Solar System is a hostile place, swarmed with parasites! Listed are the planets one can visit (and get killed at), along with Mob Spawns and Ore Distributions for each planet. _**All vanilla ores, Copper, and Tin generate everywhere, including asteroids.**_ Any ores or materials listed under a planet generate there. Some ores generate on two planets.
 
 **The following mobs spawn on all planets in the Solar System. "Betweenlands" and "Pluto" do not spawn any parasites**
 - Assimilated Mobs
