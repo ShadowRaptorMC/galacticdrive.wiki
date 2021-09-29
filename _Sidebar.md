@@ -8,6 +8,6 @@
 
 > ## Changelogs
 
-- [0.1alpha](https://github.com/zediious/galacticdrive/wiki/0.1alpha)
-
 - [0.2alpha](https://github.com/zediious/galacticdrive/wiki/0.2alpha)
+
+- [0.1alpha](https://github.com/zediious/galacticdrive/wiki/0.1alpha)
