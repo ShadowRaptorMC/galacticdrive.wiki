@@ -49,7 +49,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Yellorite
 
 
-# Venus (Parasite Hive)
+# Ewell-16 (Parasite Hive)
 ### Humans made a mistake using this planet as their nuclear waste depot...
 - ID: 4598
 - World: JED Defined SRParasites Infested Plains Biome
@@ -62,7 +62,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Naquadah Ore
 - Aluminum
 
-# Mercury
+# Melgamar
 ### Still a bit cold... not.
 - ID: -1
 - World: The Nether (Nether Overload)
@@ -78,7 +78,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Benitoite
 - Energized Glowstone
 
-# Tropics
+# Ryusta
 ### Not the vacation you were expecting.
 - ID: -127
 - World: Tropicraft
@@ -160,12 +160,3 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 ### Ores
 - Anglesite
 - Resonant Ender
-
-# The Moon (WIP)
-### It was nice after the terraforming... until it blew up and became even better!
-- ID: 130
-- World: _Not fully defined_
-### Mob Spawns
-- _Not fully defined_
-### Ores
-- _Not fully defined_
