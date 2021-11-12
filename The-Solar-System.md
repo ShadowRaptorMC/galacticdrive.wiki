@@ -10,6 +10,7 @@ The Galactic Drive Solar System is a hostile place, swarmed with parasites! List
 **The following mobs spawn on all planets in the Solar System. "Betweenlands" and "Pluto" do not spawn any parasites**
 - Assimilated Mobs
 - Rupter
+- Grunt
 - Heavy and Flying Carrier
 - Dreadnaught! (very rare)
 
