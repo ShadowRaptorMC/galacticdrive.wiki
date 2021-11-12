@@ -30,7 +30,10 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - ID: -500
 - World: JED Defined RTG Biomes'o'Plenty Grove Biome
 ### Mob Spawns
-- _Not fully defined_
+- Iron Golems
+- Lycanite Maka
+- Lycanite Arisaur
+- Assimilated Parasites
 ### Ores
 - Vanilla Ores
 - Copper and Tin
