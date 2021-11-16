@@ -145,6 +145,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - ID: 112
 - World: LOST-Wasteland
 ### Mob Spawns
+- Ferrous Wroughtnaut (Modified Structure)
 - Feral Ghoul
 - Adapted Reeker
 - Warden
@@ -152,6 +153,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Lycanite Calpod
 - Lycanite Kobold
 ### Ores
+- Titanium (Ferrous Wroughtnaut drop)
 - Lead
 - Nickel
 
