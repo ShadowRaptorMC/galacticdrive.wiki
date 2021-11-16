@@ -116,16 +116,6 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Silver
 - Bone ore
 
-# Betweenlands (WIP)
-### Something in the air keeps the parasites away, to say nothing of the local residents.
-- ID: 20
-- World: The Betweenlands
-### Mob Spawns
-- _Not fully defined_
-### Ores
-- Crimson, Aqua, and Green Middle Gems
-- Destablized Redstone
-
 # Glacia
 ### A frozen waste, with more dangers than one.
 - ID: 111
@@ -156,6 +146,16 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Titanium (Ferrous Wroughtnaut drop)
 - Lead
 - Nickel
+
+# Betweenlands (WIP)
+### Something in the air keeps the parasites away, to say nothing of the local residents.
+- ID: 20
+- World: The Betweenlands
+### Mob Spawns
+- _Not fully defined_
+### Ores
+- Crimson, Aqua, and Green Middle Gems
+- Destablized Redstone
 
 # Pluto (WIP)
 ### Some are born...to the endless night.
