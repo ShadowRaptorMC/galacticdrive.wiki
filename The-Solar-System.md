@@ -42,7 +42,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 # Earth (WIP)
 ### The age of the zombie will never pass!
 - ID: 0
-- World: RTG overworld
+- World: RTG overworld (No Biomes O' Plenty biomes)
 ### Mob Spawns
 - Overseer
 - Adapted Summoner
