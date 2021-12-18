@@ -29,7 +29,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 # Roika (Spawn Planet) (WIP)
 ### Just another day...right?
 - ID: -500
-- World: JED Defined RTG Biomes'o'Plenty Grove Biome
+- World: JED Defined RTG Biomes O'Plenty Grove Biome
 ### Mob Spawns
 - Iron Golems
 - Lycanite Maka
