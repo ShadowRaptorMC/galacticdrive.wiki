@@ -1,4 +1,4 @@
-![Pack Map](https://i.imgur.com/RuasVn9.png)
+![Pack Map](https://i.imgur.com/9HvBgze.png)
 # Galactic Drive Solar System
 
 ### Mob Spawning, Ore Distributions, and more!
