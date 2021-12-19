@@ -147,16 +147,6 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Lead
 - Nickel
 
-# Betweenlands (WIP)
-### Something in the air keeps the parasites away, to say nothing of the local residents.
-- ID: 20
-- World: The Betweenlands
-### Mob Spawns
-- _Not fully defined_
-### Ores
-- Crimson, Aqua, and Green Middle Gems
-- Destablized Redstone
-
 # Pluto (WIP)
 ### Some are born...to the endless night.
 - ID: 1
