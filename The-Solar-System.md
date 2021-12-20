@@ -39,6 +39,19 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Vanilla Ores
 - Copper and Tin
 
+# Ewell-16 (Parasite Hive)
+### Humans made a mistake using this planet as their nuclear waste depot...
+- ID: 4598
+- World: JED Defined SRParasites Infested Plains Biome
+### Mob Spawns
+- Stage IV Beckons uniquely spawn here in Parasite Hive structures.
+- Beckons will forcefully spawn here rather than just on parasite death. Infestation!
+- Bolster
+- Light Bomber
+### Ores
+- Naquadah Ore
+- Aluminum
+
 # Earth
 ### The age of the zombie will never pass!
 - ID: 0
@@ -52,19 +65,6 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Nickel
 - Yellorite
 
-
-# Ewell-16 (Parasite Hive)
-### Humans made a mistake using this planet as their nuclear waste depot...
-- ID: 4598
-- World: JED Defined SRParasites Infested Plains Biome
-### Mob Spawns
-- Stage IV Beckons uniquely spawn here in Parasite Hive structures.
-- Beckons will forcefully spawn here rather than just on parasite death. Infestation!
-- Bolster
-- Light Bomber
-### Ores
-- Naquadah Ore
-- Aluminum
 
 # Melgamar
 ### Still a bit cold... not.
