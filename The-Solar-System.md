@@ -26,7 +26,7 @@ The Galactic Drive Solar System is a hostile place, swarmed with parasites! List
 
 Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimilated parasites can transform into primitive parasites after getting kills, so after staying in an area for some time there will be a wider variety on each planet.
 
-# Roika (Spawn Planet) (WIP)
+# Roika - The Spawn Planet
 ### Just another day...right?
 - ID: -500
 - World: JED Defined RTG Biomes O'Plenty Grove Biome
@@ -39,7 +39,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Vanilla Ores
 - Copper and Tin
 
-# Earth (WIP)
+# Earth
 ### The age of the zombie will never pass!
 - ID: 0
 - World: RTG overworld (No Biomes O' Plenty biomes)
@@ -147,7 +147,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Lead
 - Nickel
 
-# Pluto (WIP)
+# Pluto
 ### Some are born...to the endless night.
 - ID: 1
 - World: The End
