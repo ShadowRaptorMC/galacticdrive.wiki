@@ -39,7 +39,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - Vanilla Ores
 - Copper and Tin
 
-# Ewell-16 (Parasite Hive)
+# Ewell-16 - The Parasite Hive
 ### Humans made a mistake using this planet as their nuclear waste depot...
 - ID: 4598
 - World: JED Defined SRParasites Infested Plains Biome
