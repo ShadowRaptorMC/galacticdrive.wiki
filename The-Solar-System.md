@@ -7,7 +7,7 @@
 
 The Galactic Drive Solar System is a hostile place, swarmed with parasites! Listed are the planets one can visit (and get killed at), along with Mob Spawns and Ore Distributions for each planet. _**All vanilla ores, Copper, and Tin generate everywhere, including asteroids.**_ Any ores or materials listed under a planet generate there. Some ores generate on two planets.
 
-**The following mobs spawn on all planets in the Solar System. "Betweenlands" and "Pluto" do not spawn any parasites**
+**The following mobs spawn on all planets in the Solar System. Parasites do not spawn on Pluto/The End at all.**
 - Assimilated Mobs
 - Rupter
 - Grunt
