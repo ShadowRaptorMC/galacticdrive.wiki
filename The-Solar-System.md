@@ -41,7 +41,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 
 # Ewell-16 - The Parasite Hive
 ### Humans made a mistake using this planet as their nuclear waste depot...
-- ID: 4598
+- ID: 4500
 - World: JED Defined SRParasites Infested Plains Biome
 ### Mob Spawns
 - Stage IV Beckons uniquely spawn here in Parasite Hive structures.
