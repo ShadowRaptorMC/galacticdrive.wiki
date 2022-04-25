@@ -100,6 +100,17 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 ### Ores
 - Zircon, Azurite, and Eudialyte Crystals
 
+# Ryusta - Underground
+### I don't think this has been charted...
+- ID: 66
+- World: The Erebus
+### Mob Spawns
+- Default Erebus Mobs
+- _Others being determined_
+### Ores
+- Default Erebus Ore Generation
+- _Others being determined_
+
 # Atum
 ### Space-Camel un-paradise.
 - ID: 17
