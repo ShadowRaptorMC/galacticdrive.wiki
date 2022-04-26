@@ -103,7 +103,8 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 
 # Ryusta - Underground
 ### I don't think this has been charted...
-Accessed by falling below Y-0 of Ryusta through a hole that rarely forms at bedrock, this subterranean area is home to vast jungles, and huge bugs! _Other unique aspects of this dimension are still being determined._
+Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedrock, this subterranean area is home to vast jungles, and huge bugs! _Other unique aspects of this dimension are still being determined._
+### Info
 - ID: 66
 - World: The Erebus
 ### Mob Spawns
