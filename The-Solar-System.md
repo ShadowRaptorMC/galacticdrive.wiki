@@ -13,8 +13,8 @@ The Galactic Drive Solar System is a hostile place, swarmed with parasites! List
 - Grunt
 - Host
 - Heavy and Flying Carrier
-- Dreadnaught (Very rare!)
-- Overlord (Very rare!
+- Dreadnaught (Very rare, not on Roika)
+- Overlord (Very rare, not on Roika)
 
 **These ores will generate inside of asteroids found in space. Mining Lasers!**
 - All vanilla ores
