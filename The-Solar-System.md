@@ -30,6 +30,8 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 
 # Roika - The Spawn Planet
 ### Just another day...right?
+This is where you begin the modpack, after having crash-landed your ship due to a power malfunction. This planet has not seen the brunt of the Parasite infestation just yet, but it will soon begin...
+### Info
 - ID: -500
 - World: JED Defined RTG Biomes O'Plenty Grove Biome
 ### Mob Spawns
