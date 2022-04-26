@@ -47,7 +47,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - World: JED Defined SRParasites Infested Plains Biome
 ### Mob Spawns
 - Stage IV Beckons uniquely spawn here in Parasite Hive structures.
-- All Scape and Run: Parasites Mobs spawn here
+- All "Scape and Run: Parasites" mobs spawn here.
 ### Ores
 - Naquadah Ore
 - Aluminum
