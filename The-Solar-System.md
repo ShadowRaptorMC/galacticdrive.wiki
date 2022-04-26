@@ -7,21 +7,23 @@
 
 The Galactic Drive Solar System is a hostile place, swarmed with parasites! Listed are the planets one can visit (and get killed at), along with Mob Spawns and Ore Distributions for each planet. _**All vanilla ores, Copper, and Tin generate everywhere, including asteroids.**_ Any ores or materials listed under a planet generate there. Some ores generate on two planets.
 
-**The following mobs spawn on all planets in the Solar System. Parasites do not spawn on Pluto/The End at all.**
+**The following mobs spawn on all planets in the Solar System. Parasites do not spawn on Pluto/Ryusta - Underground at all.**
 - Assimilated Mobs
 - Rupter
 - Grunt
+- Host
 - Heavy and Flying Carrier
-- Dreadnaught! (very rare)
+- Dreadnaught (Very rare!)
+- Overlord (Very rare!
 
 **These ores will generate inside of asteroids found in space. Mining Lasers!**
 - All vanilla ores
 - Copper and Tin
-- Aluminum, Lead, Silver, Nickel VERY RARELY
-- Energized Redstone (Rarely)
+- Aluminum, Lead, Silver, Nickel (Very rare!)
+- Energized Redstone
 - Osmium
 - Charged Certus Quartz
-- Platinum (not yet implemented)
+- Platinum (Currently has no use)
 - Thorium, Uranium, Boron, Lithium, Magnesium (might be temporary)
 
 Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimilated parasites can transform into primitive parasites after getting kills, so after staying in an area for some time there will be a wider variety on each planet.
@@ -45,9 +47,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - World: JED Defined SRParasites Infested Plains Biome
 ### Mob Spawns
 - Stage IV Beckons uniquely spawn here in Parasite Hive structures.
-- Beckons will forcefully spawn here rather than just on parasite death. Infestation!
-- Bolster
-- Light Bomber
+- All Scape and Run: Parasites Mobs spawn here
 ### Ores
 - Naquadah Ore
 - Aluminum
@@ -57,7 +57,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - ID: 0
 - World: RTG overworld (No Biomes O' Plenty biomes)
 ### Mob Spawns
-- Overseer
+- Overseer Parasite
 - Adapted Summoner
 - Techguns overworld spawns/structures. Mobs spawn all times of the day.
 ### Ores
@@ -71,7 +71,8 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - ID: -1
 - World: The Nether (Nether Overload)
 ### Mob Spawns
-- Adapted Arachnida
+- Crux Parasite
+- Heed Parasite
 - Adapted Yelloweye
 - Cyberdemon/Pigman Soldiers
 - Naga
@@ -116,7 +117,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - ID: 17
 - World: Atum
 ### Mob Spawns
-- Vigilante
+- Vigilante Parasite
 - Adapted Manducator
 - Increased Brigand/Barbarian spawns.
 - Lycanite Cryptkeeper
@@ -132,7 +133,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 - ID: 111
 - World: JED Defined RTG Ice Spikes/Frozen Rivers
 ### Mob Spawns
-- Adapted Longarms
+- Marauder Parasite
 - Adapted Yelloweye
 - Frostmaw
 - Lycanite Maug
