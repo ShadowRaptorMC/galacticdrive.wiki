@@ -8,6 +8,8 @@
 
 > ## Changelogs
 
-- [0.1](https://github.com/ShadowRaptorMC/galacticdrive/wiki/0.1-Changelog)
+- [0.2.2](https://github.com/ShadowRaptorMC/galacticdrive/wiki/0.2.2-Changelog)
 
 - [0.2.1](https://github.com/ShadowRaptorMC/galacticdrive/wiki/0.2.1-Changelog)
+
+- [0.1](https://github.com/ShadowRaptorMC/galacticdrive/wiki/0.1-Changelog)
