@@ -5,3 +5,9 @@
 - [Beginning the Modpack](https://github.com/zediious/galacticdrive/wiki/Beginning-the-Modpack)
 
 - [The Solar System](https://github.com/zediious/galacticdrive/wiki/The-Solar-System)
+
+> ## Changelogs
+
+- [0.1](https://github.com/ShadowRaptorMC/galacticdrive/wiki/0.1-Changelog)
+
+- 0.2.1](https://github.com/ShadowRaptorMC/galacticdrive/wiki/0.2.1-Changelog)
