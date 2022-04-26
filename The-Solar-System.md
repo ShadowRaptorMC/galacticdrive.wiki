@@ -46,6 +46,7 @@ This is where you begin the modpack, after having crash-landed your ship due to 
 # Ewell-16 - The Parasite Hive
 ### Humans made a mistake using this planet as their nuclear waste depot...
 The Parasite Infestation began here, due to the careless disposal of nuclear waste by humans of past civilization. It is an extremely dangerous place to be, however the boons of danger are often high!
+### Info
 - ID: 4500
 - World: JED Defined SRParasites Infested Plains Biome
 ### Mob Spawns
