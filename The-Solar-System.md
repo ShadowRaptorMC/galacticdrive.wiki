@@ -83,6 +83,7 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 - Lycanite Afrit
 - Lycanite Volcan (Only at Nether Fortresses)
 ### Ores
+- Nether Quartz
 - Cobalt and Ardite
 - Benitoite
 - Energized Glowstone
@@ -112,11 +113,12 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 - ID: 66
 - World: The Erebus
 ### Mob Spawns
-- Default Erebus Mobs
+- A wide variety of large bugs
 - _Others being determined_
 ### Ores
-- Default Erebus Ore Generation
-- _Others being determined_
+- Platinum Ore
+- Jade Ore
+- Petrified Quartz (Nether Quartz)
 
 # Atum
 ### Space-Camel un-paradise.
