@@ -24,7 +24,6 @@ The Galactic Drive Solar System is a hostile place, swarmed with parasites! List
 - Energized Redstone
 - Osmium
 - Charged Certus Quartz
-- Platinum (Currently has no use)
 - Thorium, Uranium, Boron, Lithium, Magnesium (might be temporary)
 
 Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimilated parasites can transform into primitive parasites after getting kills, so after staying in an area for some time there will be a wider variety on each planet.
