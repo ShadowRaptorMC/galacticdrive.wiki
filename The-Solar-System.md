@@ -118,7 +118,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 ### Ores
 - Platinum Ore
 - Jade Ore
-- Red Gems
+- Redgem
 - Petrified Quartz (Nether Quartz)
 
 # Atum
