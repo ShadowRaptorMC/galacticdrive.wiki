@@ -38,6 +38,7 @@ This is where you begin the modpack, after having crash-landed your ship due to 
 - Iron Golems
 - Lycanite Maka
 - Lycanite Arisaur
+- Lycanite Krake
 - Assimilated Parasites
 ### Ores
 - Vanilla Ores
