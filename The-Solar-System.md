@@ -33,7 +33,7 @@ Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimila
 This is where you begin the modpack, after having crash-landed your ship due to a power malfunction. This planet has not seen the brunt of the Parasite infestation just yet, but it will soon begin...
 ### Info
 - ID: -500
-- World: JED Defined RTG Biomes O'Plenty Grove Biome
+- World: Topography Defined
 ### Mob Spawns
 - Iron Golems
 - Lycanite Maka
@@ -140,7 +140,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 # Glacia
 ### A frozen waste, with more dangers than one.
 - ID: 111
-- World: JED Defined RTG Ice Spikes/Frozen Rivers
+- World: Topography Defined
 ### Mob Spawns
 - Marauder Parasite
 - Adapted Yelloweye
