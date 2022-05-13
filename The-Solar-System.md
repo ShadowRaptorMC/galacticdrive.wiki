@@ -28,9 +28,9 @@ The Galactic Drive Solar System is a hostile place, swarmed with parasites! List
 
 Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimilated parasites can transform into primitive parasites after getting kills, so after staying in an area for some time there will be a wider variety on each planet.
 
-# Roika - The Spawn Planet
+# Roika - The Spawn Moon
 ### Just another day...right?
-This is where you begin the modpack, after having crash-landed your ship due to a power malfunction. This planet has not seen the brunt of the Parasite infestation just yet, but it will soon begin...
+This is where you begin the modpack, after having crash-landed your ship due to a power malfunction. This Terra-formed Moon has not seen the brunt of the Parasite infestation just yet, but it will soon begin...
 ### Info
 - ID: -500
 - World: Topography Defined
