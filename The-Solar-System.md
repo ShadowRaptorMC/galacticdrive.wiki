@@ -11,7 +11,6 @@ The Galactic Drive Solar System is a hostile place, swarmed with parasites! List
 - Assimilated Mobs
 - Rupter
 - Grunt
-- Host
 - Primitive Arachnida
 - Heavy and Flying Carrier (Not on Roika)
 - Dreadnaught (Very rare, not on Roika)
@@ -40,6 +39,7 @@ This is where you begin the modpack, after having crash-landed your ship due to 
 - Lycanite Arisaur
 - Lycanite Krake
 - Assimilated Parasites
+- Host Parasite
 ### Ores
 - Vanilla Ores
 - Copper and Tin
