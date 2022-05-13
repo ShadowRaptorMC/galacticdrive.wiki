@@ -12,8 +12,8 @@ The Galactic Drive Solar System is a hostile place, swarmed with parasites! List
 - Rupter
 - Grunt
 - Host
-- Heavy and Flying Carrier
 - Primitive Arachnida
+- Heavy and Flying Carrier (Not on Roika)
 - Dreadnaught (Very rare, not on Roika)
 - Overlord (Very rare, not on Roika)
 
