@@ -38,7 +38,6 @@ This is where you begin the modpack, after having crash-landed your ship due to 
 - Lycanite Maka
 - Lycanite Arisaur
 - Lycanite Krake
-- Assimilated Parasites
 - Host Parasite
 ### Ores
 - Vanilla Ores
@@ -63,7 +62,7 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 - World: RTG overworld (No Biomes O' Plenty biomes)
 ### Mob Spawns
 - Overseer Parasite
-- Adapted Summoner
+- Adapted Summoner Parasite
 - Techguns overworld spawns/structures. Mobs spawn all times of the day.
 ### Ores
 - Emerald
@@ -78,7 +77,7 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 ### Mob Spawns
 - Crux Parasite
 - Heed Parasite
-- Adapted Yelloweye
+- Adapted Yelloweye Parasite
 - Cyberdemon/Pigman Soldiers
 - Naga
 - Lycanite Afrit
@@ -95,8 +94,8 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 - World: Tropicraft
 ### Mob Spawns
 - Barako the Sun God (Modified Structure)
-- Adapted Reeker
-- Adapted Longarms
+- Adapted Reeker Parasite
+- Adapted Longarms Parasite
 - Folliath
 - Lycanite Arisaur
 - Lycanite Feradon
@@ -128,7 +127,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 - World: Atum
 ### Mob Spawns
 - Vigilante Parasite
-- Adapted Manducator
+- Adapted Manducator Parasite
 - Increased Brigand/Barbarian spawns.
 - Lycanite Cryptkeeper
 - Lycanite Roc
@@ -144,7 +143,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 - World: Topography Defined
 ### Mob Spawns
 - Marauder Parasite
-- Adapted Yelloweye
+- Adapted Yelloweye Parasite
 - Frostmaw
 - Lycanite Maug
 - Lycanite Frostweaver
@@ -159,8 +158,8 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 ### Mob Spawns
 - Ferrous Wroughtnaut (Modified Structure)
 - Feral Ghoul
-- Adapted Reeker
-- Warden
+- Adapted Reeker Parasite
+- Warden Parasite
 - Lycanite Geist
 - Lycanite Calpod
 - Lycanite Kobold
