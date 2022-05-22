@@ -170,6 +170,16 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 - Lead
 - Nickel
 
+# Moreitus
+### A swampy land, with a thick haze hanging in the air.
+- ID: 110
+- World: Topography Defined
+### Mob Spawns
+- _Others being determined_
+### Ores
+- Dilithium Ore
+- Tritanium Ore
+
 # Pluto
 ### Some are born...to the endless night.
 - ID: 1
