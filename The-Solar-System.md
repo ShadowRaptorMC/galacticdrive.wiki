@@ -91,7 +91,7 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 # Ryusta
 ### Not the vacation you were expecting.
 - ID: -127
-- World: Tropicraft
+- World: Tropicraft Tropics
 ### Mob Spawns
 - Barako the Sun God (Modified Structure)
 - Adapted Reeker Parasite
