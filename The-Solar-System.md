@@ -1,5 +1,6 @@
+# The Galactic Drive Solar System
+
 ![Pack Map](https://i.imgur.com/XtJz1lj.png)
-# Galactic Drive Solar System
 
 ### Mob Spawning, Ore Distributions, and more!
 
