@@ -60,7 +60,7 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 # Earth
 ### The age of the zombie will never pass!
 - ID: 0
-- World: Overworld with RTG Vanilla and "Oh The Biomes You'll Go" biomes.
+- World: Overworld with RTG Vanilla and "Traverse" biomes.
 ### Mob Spawns
 - Overseer Parasite
 - Adapted Summoner Parasite
