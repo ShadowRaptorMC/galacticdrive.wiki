@@ -176,7 +176,15 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 - ID: 110
 - World: Topography Defined
 ### Mob Spawns
-- _Others being determined_
+- Adapted Arachnida
+- Lycanite Quetzodracl
+- Lycanite Shambler
+- Lycanite Geken
+- Lycanite Ghoul
+- Lycanite Dawon
+- Lycanite Concapede
+- Lycanite Darkling
+- Lycanite Aglebemu
 ### Ores
 - Dilithium Ore
 - Tritanium Ore
