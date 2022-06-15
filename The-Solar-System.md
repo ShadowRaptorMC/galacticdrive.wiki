@@ -38,7 +38,9 @@ This is where you begin the modpack, after having crash-landed your ship due to 
 - Iron Golems
 - Lycanite Maka
 - Lycanite Arisaur
-- Lycanite Krake
+- Lycanite Wildkin
+- Lycanite Wisp
+- Lycanite Nymph
 - Host Parasite
 ### Ores
 - Vanilla Ores
@@ -98,7 +100,6 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 - Adapted Reeker Parasite
 - Adapted Longarms Parasite
 - Folliath
-- Lycanite Arisaur
 - Lycanite Feradon
 - Lycanite Aspid
 - Lycanite Chupacabra
