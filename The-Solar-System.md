@@ -100,6 +100,7 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 - Adapted Reeker Parasite
 - Adapted Longarms Parasite
 - Folliath
+- Lycanite Arisaur
 - Lycanite Feradon
 - Lycanite Aspid
 - Lycanite Chupacabra
