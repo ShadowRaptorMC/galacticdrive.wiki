@@ -58,6 +58,7 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 ### Ores
 - Naquadah Ore
 - Aluminum
+- Destabilized Redstone
 
 # Earth
 ### The age of the zombie will never pass!
