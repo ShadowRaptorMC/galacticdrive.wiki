@@ -26,7 +26,7 @@ The Galactic Drive Solar System is a hostile place, swarmed with parasites! List
 - Destabilized Redstone
 - Thorium, Uranium, Boron, Lithium, Magnesium (might be temporary)
 
-Many mobs that spawn can be assimilated by parasites. Keep in mind that Assimilated parasites can transform into primitive parasites after getting kills, so after staying in an area for some time there will be a wider variety on each planet.
+Most mobs that spawn will be assimilated/transformed when killed by parasites. Keep in mind that Assimilated parasites can transform into primitive parasites after getting kills. Many mobs will also transform directly into a primitive parasite when killed. Due to this, after staying in an area for some time there will be a wider variety on each planet.
 
 # Roika - The Spawn Moon
 ### Just another day...right?
