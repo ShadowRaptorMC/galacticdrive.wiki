@@ -34,6 +34,7 @@ This is where you begin the modpack, after having crash-landed your ship due to 
 ### Info
 - ID: -500
 - World: Topography Defined
+- Biomes: Grove, Chaparral, Land of Lakes, Cherry Blossom Grove
 ### Mob Spawns
 - Iron Golems
 - Lycanite Maka
@@ -51,7 +52,8 @@ This is where you begin the modpack, after having crash-landed your ship due to 
 The Parasite Infestation began here, due to the careless disposal of nuclear waste by humans of past civilization. It is an extremely dangerous place to be, however the boons of danger are often high!
 ### Info
 - ID: 4500
-- World: JED Defined SRParasites Infested Plains Biome
+- World: JED Defined
+- Biomes: SRParasites Infested Plains
 ### Mob Spawns
 - Stage IV Beckons uniquely spawn here in Parasite Hive structures.
 - All "Scape and Run: Parasites" mobs spawn here.
@@ -63,7 +65,8 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 # Earth
 ### The age of the zombie will never pass!
 - ID: 0
-- World: Overworld with RTG Vanilla and "Traverse" biomes.
+- World: Overworld
+- Biomes: RTG Vanilla and Traverse Biomes
 ### Mob Spawns
 - Overseer Parasite
 - Adapted Summoner Parasite
@@ -77,7 +80,8 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 # Melgamar
 ### Still a bit cold... not.
 - ID: -1
-- World: The Nether (Nether Overload)
+- World: The Nether
+- Biomes: Nether Overload Biomes
 ### Mob Spawns
 - Crux Parasite
 - Heed Parasite
@@ -101,6 +105,7 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 ### Not the vacation you were expecting.
 - ID: -127
 - World: Tropicraft Tropics
+- Biomes: Tropicraft Biomes
 ### Mob Spawns
 - Barako the Sun God (Modified Structure)
 - Adapted Reeker Parasite
@@ -121,6 +126,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 ### Info
 - ID: 66
 - World: The Erebus
+- Biomes: Erebus Biomes
 ### Mob Spawns
 - A wide variety of large bugs
 - _Others being determined_
@@ -134,6 +140,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 ### Space-Camel un-paradise.
 - ID: 17
 - World: Atum
+- Biomes: Atum Biomes
 ### Mob Spawns
 - Vigilante Parasite
 - Adapted Manducator Parasite
@@ -150,6 +157,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 ### A frozen waste, with more dangers than one.
 - ID: 111
 - World: Topography Defined
+- Biomes: Alps, Alp Foothills, Ice Mountains, Mutated Ice Flats, Glacier Spikes, Glaciers, Snowy Coniferous Forest, Snowy Forest
 ### Mob Spawns
 - Marauder Parasite
 - Adapted Yelloweye Parasite
@@ -169,6 +177,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 ### Evidence of nuclear destruction everywhere...
 - ID: 112
 - World: LOST-Wasteland
+- Biomes: Nuclear Wasteland
 ### Mob Spawns
 - Ferrous Wroughtnaut (Modified Structure)
 - Feral Ghoul
@@ -186,6 +195,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 ### A swampy land, with a thick haze hanging in the air.
 - ID: 110
 - World: Topography Defined
+- Biomes: Bayou, Bamboo Forest, Overgrown Cliffs, Mangrove, Kelp Forest
 ### Mob Spawns
 - Adapted Arachnida Parasite
 - Lycanite Quetzodracl
