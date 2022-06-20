@@ -89,7 +89,7 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 - Lycanite Behemofet
 - Lycanite Afrit
 - Lycanite Grell
-- Lycanite Khalil
+- Lycanite Khalk
 - Lycanite Salamander
 ### Ores
 - Nether Quartz
