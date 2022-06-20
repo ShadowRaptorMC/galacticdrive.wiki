@@ -34,7 +34,7 @@ This is where you begin the modpack, after having crash-landed your ship due to 
 ### Info
 - ID: -500
 - World: Topography Defined
-- Biomes: Grove, Chaparral, Land of Lakes, Cherry Blossom Grove
+- Biomes: Grove, Chaparral, Land of Lakes, Cherry Blossom Grove using RTG Generation
 ### Mob Spawns
 - Iron Golems
 - Lycanite Maka
@@ -66,7 +66,7 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 ### The age of the zombie will never pass!
 - ID: 0
 - World: Overworld
-- Biomes: RTG Vanilla and Traverse Biomes
+- Biomes: Vanilla and Traverse Biomes using RTG Generation
 ### Mob Spawns
 - Overseer Parasite
 - Adapted Summoner Parasite
@@ -195,7 +195,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 ### A swampy land, with a thick haze hanging in the air.
 - ID: 110
 - World: Topography Defined
-- Biomes: Bayou, Bamboo Forest, Overgrown Cliffs, Mangrove, Kelp Forest
+- Biomes: Bayou, Bamboo Forest, Overgrown Cliffs, Mangrove, Kelp Forest using RTG Generation
 ### Mob Spawns
 - Adapted Arachnida Parasite
 - Lycanite Quetzodracl
