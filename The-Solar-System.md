@@ -84,8 +84,13 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 - Adapted Yelloweye Parasite
 - Cyberdemon/Pigman Soldiers
 - Naga
-- Lycanite Afrit
+- Lycanite Amalgalich (Very rare)
 - Lycanite Volcan (Only at Nether Fortresses)
+- Lycanite Behemofet
+- Lycanite Afrit
+- Lycanite Grell
+- Lycanite Khalil
+- Lycanite Salamander
 ### Ores
 - Nether Quartz
 - Cobalt and Ardite
