@@ -188,6 +188,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 - Lycanite Concapede
 - Lycanite Darkling
 - Lycanite Aglebemu
+- Lycanite Roa
 ### Ores
 - Dilithium Ore
 - Tritanium Ore
