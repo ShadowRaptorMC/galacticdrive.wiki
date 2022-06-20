@@ -149,10 +149,13 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 - Marauder Parasite
 - Adapted Yelloweye Parasite
 - Frostmaw
+- Polar Bear
 - Lycanite Bobeko
 - Lycanite Warg
 - Lycanite Maug
+- Lycanite Arix
 - Lycanite Frostweaver
+- Lycanite Wendigo
 ### Ores
 - Aluminum
 - Certus Quartz
