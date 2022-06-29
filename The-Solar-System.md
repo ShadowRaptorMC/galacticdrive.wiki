@@ -210,7 +210,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 ### Ores
 - Dilithium
 - Tritanium
-- Emerald
+- Emerald (Overgrown Cliffs)
 
 # Pluto
 ### Some are born...to the endless night.
