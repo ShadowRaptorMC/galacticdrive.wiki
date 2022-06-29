@@ -58,7 +58,7 @@ The Parasite Infestation began here, due to the careless disposal of nuclear was
 - Stage IV Beckons uniquely spawn here in Parasite Hive structures.
 - All "Scape and Run: Parasites" mobs spawn here.
 ### Ores
-- Naquadah Ore
+- Naquadah
 - Aluminum
 - Destabilized Redstone
 
@@ -131,8 +131,8 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 - A wide variety of large bugs
 - _Others being determined_
 ### Ores
-- Platinum Ore
-- Jade Ore
+- Platinum
+- Jade
 - Redgem
 - Petrified Quartz (Nether Quartz)
 
@@ -151,7 +151,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 ### Ores
 - Emerald
 - Silver
-- Bone ore
+- Bone Ore
 
 # Glacia
 ### A frozen waste, with more dangers than one.
@@ -208,8 +208,9 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 - Lycanite Aglebemu
 - Lycanite Roa
 ### Ores
-- Dilithium Ore
-- Tritanium Ore
+- Dilithium
+- Tritanium
+- Emerald
 
 # Pluto
 ### Some are born...to the endless night.
