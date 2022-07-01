@@ -217,7 +217,7 @@ Accessed by falling below Y-0 of Ryusta through a cave that rarely forms at bedr
 - ID: 1
 - World: The End
 ### Mob Spawns
-- _Not fully defined_
+- Lycanite Spectre
 ### Ores
 - Anglesite
 - Resonant Ender
