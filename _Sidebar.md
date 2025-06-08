@@ -8,6 +8,8 @@
 
 > ## Changelogs
 
+- Changelogs post-0.2.5 can be found in the [Releases](https://github.com/ShadowRaptorMC/galacticdrive/releases) page.
+
 - [0.2.5](https://github.com/ShadowRaptorMC/galacticdrive/wiki/0.2.5-Changelog)
 
 - [0.2.4](https://github.com/ShadowRaptorMC/galacticdrive/wiki/0.2.4-Changelog)
